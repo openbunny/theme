@@ -13,7 +13,7 @@ jobs:
     name: Web
     permissions:
       contents: read
-    uses: openbunny/.github/.github/workflows/reusable-check.yml@2050692900f7dcd883e416ebee37a1b97b119203 # v0.3.0
+    uses: openbunny/.github/.github/workflows/reusable-check.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
     with:
       runner: ubuntu-24.04
       tools: node just
@@ -24,7 +24,7 @@ jobs:
     name: Swift
     permissions:
       contents: read
-    uses: openbunny/.github/.github/workflows/reusable-check.yml@2050692900f7dcd883e416ebee37a1b97b119203 # v0.3.0
+    uses: openbunny/.github/.github/workflows/reusable-check.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
     with:
       runner: macos-26
       xcode: '26.0'
@@ -35,7 +35,7 @@ jobs:
     name: npm audit
     permissions:
       contents: read
-    uses: openbunny/.github/.github/workflows/reusable-check.yml@2050692900f7dcd883e416ebee37a1b97b119203 # v0.3.0
+    uses: openbunny/.github/.github/workflows/reusable-check.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
     with:
       runner: ubuntu-24.04
       tools: node just
@@ -65,13 +65,13 @@ jobs:
     name: REUSE
     permissions:
       contents: read
-    uses: openbunny/.github/.github/workflows/reusable-reuse.yml@2050692900f7dcd883e416ebee37a1b97b119203 # v0.3.0
+    uses: openbunny/.github/.github/workflows/reusable-reuse.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
 
   gitleaks:
     name: Gitleaks
     permissions:
       contents: read
-    uses: openbunny/.github/.github/workflows/reusable-gitleaks.yml@2050692900f7dcd883e416ebee37a1b97b119203 # v0.3.0
+    uses: openbunny/.github/.github/workflows/reusable-gitleaks.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
     with:
       # renovate: datasource=github-releases depName=gitleaks/gitleaks
       version: 8.30.1
@@ -80,7 +80,7 @@ jobs:
     name: Zizmor
     permissions:
       contents: read
-    uses: openbunny/.github/.github/workflows/reusable-zizmor.yml@2050692900f7dcd883e416ebee37a1b97b119203 # v0.3.0
+    uses: openbunny/.github/.github/workflows/reusable-zizmor.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
     with:
       # renovate: datasource=pypi depName=zizmor
       version: 1.32.0
@@ -90,7 +90,7 @@ jobs:
     if: github.event_name == 'pull_request'
     permissions:
       contents: read
-    uses: openbunny/.github/.github/workflows/reusable-dco.yml@2050692900f7dcd883e416ebee37a1b97b119203 # v0.3.0
+    uses: openbunny/.github/.github/workflows/reusable-dco.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
 
   gate:
     name: Gate
