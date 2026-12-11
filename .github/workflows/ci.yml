@@ -83,7 +83,7 @@ jobs:
     uses: openbunny/.github/.github/workflows/reusable-zizmor.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
     with:
       # renovate: datasource=pypi depName=zizmor
-      version: 1.32.0
+      version: 1.33.1
 
   dco:
     name: DCO
